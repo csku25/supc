@@ -4,8 +4,8 @@ featured_image = "/img/banners/church.png"
 +++
 
 {{< event
-	start_date="2026-10-25"
-	title="Sección 1 Rally Point"
-	description="Evento del Distrito de Pennsilvania UPCI - Este es un momento para que todas las iglesias de la Sección 1 se unan para la predicación ungida, el culto y la comunión."
-	flyer="/img/events/rally.PNG"
+    start_date="2026-11-21"
+    title="Parada Navideña de Reading"
+    description="10am — En la Calle Penn bajando desde Calle 11 hasta Calle 2. Inscríbanse antes del 8 de Nov. para caminar con la iglesia durante la parada."
+    flyer="/img/events/holiday_parade.png"
 >}}
