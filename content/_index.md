@@ -4,6 +4,11 @@ description = "‎" #invisible character
 featured_image = "/img/banners/church.png"
 hero_button_text = "Visit Us"
 hero_button_link = "location/"
+announcement_title = "Important Announcement"
+announcement_lines = [
+  "Services on Tuesdays and Thursdays will be held in the basement. Please enter through the downstairs door.",
+  "Dec. 24 - Prayer service will not be held for the holiday."
+]
 +++
 
 <div class="scroll-section">

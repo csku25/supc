@@ -1,0 +1,21 @@
+<dialog class="home-announcement" aria-labelledby="home-announcement-title">
+  <div class="home-announcement__content">
+    <h2 id="home-announcement-title">{{ .Params.announcement_title }}</h2>
+    {{ range .Params.announcement_lines }}
+      <p>{{ . }}</p>
+    {{ end }}
+    <form method="dialog">
+      <button class="home-announcement__close" type="submit">
+        {{ if eq .Language.Lang "es" }}Cerrar{{ else }}Close{{ end }}
+      </button>
+    </form>
+  </div>
+</dialog>
+<script>
+  (function () {
+    var announcement = document.querySelector('.home-announcement');
+    if (announcement && typeof announcement.showModal === 'function') {
+      announcement.showModal();
+    }
+  }());
+</script>

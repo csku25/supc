@@ -659,6 +659,61 @@ footer > div {
     margin-right: auto !important;
 }
 
+.home-announcement {
+    width: min(36rem, calc(100% - 2rem));
+    max-height: calc(100% - 2rem);
+    padding: 0;
+    border: 0;
+    border-radius: 0.75rem;
+    color: #222;
+    box-shadow: 0 1rem 3rem rgb(0 0 0 / 35%);
+}
+
+.home-announcement::backdrop {
+    background: rgb(0 0 0 / 70%);
+}
+
+.home-announcement__content {
+    padding: clamp(1.5rem, 5vw, 2.5rem);
+}
+
+.home-announcement__content h2 {
+    margin: 0 0 1.25rem;
+    color: #8b1e13;
+    font-size: clamp(1.5rem, 5vw, 2rem);
+    line-height: 1.2;
+}
+
+.home-announcement__content p {
+    margin: 0 0 1rem;
+    font-size: 1.125rem;
+    line-height: 1.55;
+    text-align: left;
+}
+
+.home-announcement__close {
+    display: block;
+    min-width: 6rem;
+    margin: 1.5rem 0 0 auto;
+    padding: 0.65rem 1.25rem;
+    border: 0;
+    border-radius: 0.35rem;
+    background: #8b1e13;
+    color: #fff;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700;
+}
+
+.home-announcement__close:hover {
+    background: #68160e;
+}
+
+.home-announcement__close:focus-visible {
+    outline: 3px solid #222;
+    outline-offset: 3px;
+}
+
 /* ============================================================
    DESKTOP SCROLL ARROW
    ============================================================ */

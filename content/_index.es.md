@@ -4,6 +4,11 @@ description = "Spanish United Pentecostal Church"
 featured_image = "/img/banners/church.png"
 hero_button_text = "Visitarnos"
 hero_button_link = "location/"
+announcement_title = "Aviso Importante"
+announcement_lines = [
+  "Los servicios de los martes y jueves serán en el sótano. Por favor, entre por la puerta del sótano.",
+  "24 de diciembre: No habrá servicio de oración por Nochebuena."
+]
 +++
 
 <div class="scroll-section">
