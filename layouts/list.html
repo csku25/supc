@@ -90,7 +90,12 @@
           details.className = 'events-upcoming__details';
           addText(details, 'time', formatDateRange(event.startDate, event.endDate), 'events-upcoming__date');
           addText(details, 'h3', event.title, 'events-upcoming__title');
-          if (event.description) addText(details, 'p', event.description, 'events-upcoming__description');
+          if (event.description) {
+            var description = event.description
+              .replace(/&#10;/g, '\n')
+              .replace(/\\n/g, '\n');
+            addText(details, 'p', description, 'events-upcoming__description');
+          }
           if (event.readMore) {
             var readMoreLink = document.createElement('a');
             readMoreLink.className = 'ba b--moon-gray bg-light-gray br2 color-inherit dib f7 hover-bg-moon-gray link mt2 ph2 pv1';
