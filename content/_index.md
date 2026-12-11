@@ -7,7 +7,8 @@ hero_button_link = "location/"
 announcement_title = "Important Announcement"
 announcement_lines = [
   "Services on Tuesdays and Thursdays will be held in the basement. Please enter through the downstairs door.",
-  "Dec. 24 - Prayer service will not be held for the holiday."
+  "Dec. 20: Christmas Service will be held at 10:30AM instead of 2:00PM.",
+  "Dec. 24: Prayer service will not be held on Christmas Eve."
 ]
 +++
 

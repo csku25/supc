@@ -7,7 +7,8 @@ hero_button_link = "location/"
 announcement_title = "Aviso Importante"
 announcement_lines = [
   "Los servicios de los martes y jueves serán en el sótano. Por favor, entre por la puerta del sótano.",
-  "24 de diciembre: No habrá servicio de oración por Nochebuena."
+  "20 de diciembre: El servicio de Navidad empieza a las 10:30AM en vez de empezar a las 2:00PM.",
+  "24 de diciembre: No habrá servicio de oración en la Nochebuena."
 ]
 +++
 

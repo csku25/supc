@@ -4,6 +4,13 @@ featured_image = "/img/banners/church.png"
 +++
 
 {{< event
+	start_date="2026-12-20"
+	title="Servicio Navideña"
+	description="Únese con nosotros a las 10:30AM por un servicio especial para celebrar nuestro Salvador en la temporada navideña."
+	flyer="/img/events/xmas_service.png"
+>}}
+
+{{< event
 	start_date="2027-01-04"
 	end_date="2027-01-08"
 	title="Semana de Oración"
