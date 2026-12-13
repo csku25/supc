@@ -11,6 +11,13 @@ featured_image = "/img/banners/church.png"
 >}}
 
 {{< event
+	start_date="2026-12-31"
+	title="El Día Fin del Año"
+	description="Únese con nosotros a las 2:00PM por un servicio especial para celebrar la venida del año nuevo."
+	flyer="/img/events/new_years.png"
+>}}
+
+{{< event
 	start_date="2027-01-04"
 	end_date="2027-01-08"
 	title="Semana de Oración"

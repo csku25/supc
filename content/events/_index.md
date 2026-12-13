@@ -11,6 +11,13 @@ featured_image = "/img/banners/church.png"
 >}}
 
 {{< event
+	start_date="2026-12-31"
+	title="New Year's Eve"
+	description="Join us at 2:00PM for a special service to welcome in the New Year."
+	flyer="/img/events/new_years.png"
+>}}
+
+{{< event
 	start_date="2027-01-04"
 	end_date="2027-01-08"
 	title="Prayer Week"
